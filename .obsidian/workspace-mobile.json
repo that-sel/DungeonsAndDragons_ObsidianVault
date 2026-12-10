@@ -1,0 +1,237 @@
+{
+  "main": {
+    "id": "46e31bea54c21cdb",
+    "type": "split",
+    "children": [
+      {
+        "id": "16b3ca13c2036bac",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "3d8e2e7398f62372",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "Rulebooks/5e/Dungeon Master's Guide.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "Dungeon Master's Guide"
+            }
+          },
+          {
+            "id": "19d9edb95c3f768e",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "Rulebooks/5e/Player's Handbook.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "Player's Handbook"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "29d69f227252b084",
+    "type": "mobile-drawer",
+    "children": [
+      {
+        "id": "b6809037ae986a51",
+        "type": "leaf",
+        "state": {
+          "type": "file-explorer",
+          "state": {
+            "sortOrder": "alphabetical",
+            "autoReveal": false,
+            "showSearch": false,
+            "searchQuery": ""
+          },
+          "icon": "lucide-folder-closed",
+          "title": "Files"
+        }
+      },
+      {
+        "id": "2b52aa0195563ab8",
+        "type": "leaf",
+        "state": {
+          "type": "search",
+          "state": {
+            "query": "",
+            "matchingCase": false,
+            "explainSearch": false,
+            "collapseAll": false,
+            "extraContext": false,
+            "sortOrder": "alphabetical"
+          },
+          "icon": "lucide-search",
+          "title": "Search"
+        }
+      },
+      {
+        "id": "66fbf9a94684ad1b",
+        "type": "leaf",
+        "state": {
+          "type": "tag",
+          "state": {
+            "sortOrder": "frequency",
+            "useHierarchy": true,
+            "showSearch": false,
+            "searchQuery": ""
+          },
+          "icon": "lucide-tags",
+          "title": "Tags"
+        }
+      },
+      {
+        "id": "35839590db3e4750",
+        "type": "leaf",
+        "state": {
+          "type": "all-properties",
+          "state": {
+            "sortOrder": "frequency",
+            "showSearch": false,
+            "searchQuery": ""
+          },
+          "icon": "lucide-archive",
+          "title": "All properties"
+        }
+      },
+      {
+        "id": "98e6e4998f5f4706",
+        "type": "leaf",
+        "state": {
+          "type": "bookmarks",
+          "state": {
+            "showSearch": false,
+            "searchQuery": ""
+          },
+          "icon": "lucide-bookmark",
+          "title": "Bookmarks"
+        }
+      }
+    ],
+    "currentTab": 0
+  },
+  "right": {
+    "id": "e3ff01f23a1fe998",
+    "type": "mobile-drawer",
+    "children": [
+      {
+        "id": "c7d398f9ae9d9d78",
+        "type": "leaf",
+        "state": {
+          "type": "backlink",
+          "state": {
+            "file": "Rulebooks/5e/Player's Handbook.pdf",
+            "collapseAll": false,
+            "extraContext": false,
+            "sortOrder": "alphabetical",
+            "showSearch": true,
+            "searchQuery": "",
+            "backlinkCollapsed": false,
+            "unlinkedCollapsed": true
+          },
+          "icon": "links-coming-in",
+          "title": "Backlinks"
+        }
+      },
+      {
+        "id": "9b0674e58f5e0826",
+        "type": "leaf",
+        "state": {
+          "type": "outgoing-link",
+          "state": {
+            "linksCollapsed": false,
+            "unlinkedCollapsed": true
+          },
+          "icon": "links-going-out",
+          "title": "Outgoing links"
+        }
+      },
+      {
+        "id": "02a08353a82b8386",
+        "type": "leaf",
+        "state": {
+          "type": "outline",
+          "state": {
+            "followCursor": false,
+            "showSearch": false,
+            "searchQuery": ""
+          },
+          "icon": "lucide-list",
+          "title": "Outline"
+        }
+      }
+    ],
+    "currentTab": 0
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "c7d398f9ae9d9d78",
+  "lastOpenFiles": [
+    "Rulebooks/5e/Dungeon Master's Guide.pdf",
+    "Rulebooks/5e/Player's Handbook.pdf",
+    "Campaigns/Xyvalar/Worldbuilding/Worldbuilding.md",
+    "Planes of existence/Planes of existence.md",
+    "Planes of existence/images",
+    "Planes of existence",
+    "Welcome.md",
+    "Rulebooks/5e/Player's Handbook.pdf.tgsync-tmp",
+    "Rulebooks/5e/Monster Manual.pdf.tgsync-tmp",
+    "Rulebooks/5e/Expansions/Xanathar's Guide to Everything.pdf.tgsync-tmp",
+    "Rulebooks/5e/Expansions",
+    "Rulebooks/5e",
+    "Rulebooks",
+    "Rulebooks/5e/Expansions/Volo’s Guide to Monsters.pdf.tgsync-tmp",
+    "README (conflict d8b488 2026-12-02 1807).md",
+    "Homebrew Items/Salvatempo (conflict d8b488 2026-12-02 1807).md",
+    "Homebrew Items/Moneta del Tutto o Nulla (conflict d8b488 2026-12-02 1807).md",
+    "Homebrew Items/Maschera Polivocale (conflict d8b488 2026-12-02 1807).md",
+    "Homebrew Items/Lumière (conflict d8b488 2026-12-02 1807).md",
+    "Homebrew Items/Giavellotto del Passo Velato (conflict d8b488 2026-12-02 1807).md",
+    "Homebrew Items/Estrattore di Energia (conflict d8b488 2026-12-02 1807).md",
+    "Homebrew Items/Bracciale della Protezione (conflict d8b488 2026-12-02 1807).md",
+    "Cose da fare in sessione 0 (conflict d8b488 2026-12-02 1807).md",
+    "Campaigns/Xyvalar/Worldbuilding/Worldbuilding (conflict d8b488 2026-12-02 1807).md",
+    "Campaigns/Xyvalar/Worldbuilding/Veylthar (conflict d8b488 2026-12-02 1807).md",
+    "Campaigns/Xyvalar/Worldbuilding/Naevaris (conflict d8b488 2026-12-02 1807).md",
+    "Campaigns/Xyvalar/Worldbuilding/Canzoni (conflict d8b488 2026-12-02 1807).md",
+    "Campaigns/Xyvalar/Worldbuilding/Calendario di Xyvalar (conflict d8b488 2026-12-02 1807).md",
+    "Campaigns/Xyvalar/World/Nazioni di Xyvalar (conflict d8b488 2026-12-02 1807).md",
+    "Campaigns/Xyvalar/World/Città/Auroria/Florenta/Elenco luoghi (conflict d8b488 2026-12-02 1807).md",
+    "Campaigns/Xyvalar/Useful stuff/Size Chart (conflict d8b488 2026-12-02 1807).md",
+    "Campaigns/Xyvalar/Homebrew Monsters/Galleons/Shadowtide (conflict d8b488 2026-12-02 1807).md",
+    "Campaigns/Xyvalar/Homebrew Monsters/Galleons/Pirate Galleon (conflict d8b488 2026-12-02 1807).md",
+    "Campaigns/Xyvalar/Homebrew Monsters/Doe/Doe (real name Kaelen Veyrith) (conflict d8b488 2026-12-02 1807).md",
+    "Campaigns/Xyvalar-uni/Worldbuilding/Worldbuilding (conflict d8b488 2026-12-02 1807).md",
+    "Campaigns/Xyvalar-uni/Worldbuilding/Veylthar (conflict d8b488 2026-12-02 1807).md",
+    "Homebrew Items/images/time-keeper.png",
+    "Homebrew Items/images/manyvoice-mask.png",
+    "Homebrew Items/images/lumiere.png",
+    "Homebrew Items/images/javelin-of-misty-step.png",
+    "Homebrew Items/images/barrier-bracer.png",
+    "Homebrew Items/images/all-or-nothing-coin.png",
+    "Campaigns/Xyvalar/Worldbuilding/Nightreaver.jpg",
+    "Campaigns/Xyvalar/World/xyvalar_fisica.jpg",
+    "Campaigns/Xyvalar/World/xyvalar_cities.jpg",
+    "Campaigns/Xyvalar/World/veylthar_mark.png",
+    "Campaigns/Xyvalar/Timeline and random notes.canvas",
+    "Campaigns/Xyvalar-uni/Timeline and random notes.canvas",
+    "Campaigns/Burgow/Timeline and misc notes.canvas"
+  ]
+}

@@ -1,0 +1,206 @@
+{
+  "main": {
+    "id": "fe25b6ea905ae3a6",
+    "type": "split",
+    "children": [
+      {
+        "id": "d6754e8b36aecbf2",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "91017e27e69026df",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Campaigns/Xyvalar/Worldbuilding/Worldbuilding.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Worldbuilding"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "17b0ba9b173db093",
+    "type": "split",
+    "children": [
+      {
+        "id": "8594112d5d445fa1",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "eccaccb74dc738f8",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "6129ea8f09e63bf2",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "f9c1adf2d4b545c3",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "f65c7929701c3a23",
+    "type": "split",
+    "children": [
+      {
+        "id": "e71280bb8006077d",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "eb4388ddf9f492f6",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "7f759fbfc1ef12c8",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "f2874fd07c046694",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "9db31ca08c13aabb",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "c83a595060c047b3",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Welcome.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "eccaccb74dc738f8",
+  "lastOpenFiles": [
+    "Rulebooks/5e/Expansions/Guida omnicomprensiva di Xanathar.pdf",
+    "Rulebooks/5e/Expansions/Calderone omnicomprensivo di Tasha.pdf",
+    "Rulebooks/5e/Guida del Dungeon Master.pdf",
+    "Rulebooks/5e/Expansions/Volo’s Guide to Monsters.pdf",
+    "Rulebooks/5e/Expansions/Tasha's Cauldron of Everything.pdf",
+    "Rulebooks/5e/Manuale del Giocatore.pdf",
+    "Rulebooks/5e/Manuale dei Mostri.pdf",
+    "Planes of existence/Planes of existence.md",
+    "Rulebooks/5e/Dungeon Master's Guide.pdf",
+    "Campaigns/Xyvalar/Worldbuilding/Worldbuilding.md",
+    "Campaigns/Xyvalar/Timeline and random notes.canvas",
+    "Planes of existence/images/great_wheel_cosmology.png",
+    "Il.md",
+    "Welcome.md"
+  ]
+}
