@@ -1,0 +1,106 @@
+![[great_wheel_cosmology.png | Modello cosmologico della Grande Ruota]]
+
+Il multiverso è composto da 31 Piani di Esistenza, reami del mito e del mistero. Sono dimensioni composte e governate dai principi spirituali ed elementali. Si dividono in Piani Esterni e Piani Interni.
+- I Piani Esterni sono reami dello spirito e del pensiero. Qui risiedono i celestiali, gli immondi e le divinità. Il piano dell'Elysium, per esempio, non è soltanto un luogo popolato dalle creature buone, o il luogo dove si recano gli spiriti delle creature buone quando muoiono. È una manifestazione fisica della bontà stessa, nella quale il male non può prosperare. È sia uno stato della mente che un luogo fisico.
+- I Piani Interni sono manifestazioni fisiche della natura natura elementale di acqua, aria, fuoco e terra. Il Piano Elementale del Fuoco, per esempio, incarna l'essenza del fuoco, e l'intera sostanza del piano è pervasa dalla sua natura fondamentale. Le fiamme sembrano danzare perfino all'interno degli oggetti, in una manifestazione visibile e palpabile della vitalità del dominio del fuoco.
+Al centro del multiverso, si trova il Piano Materiale, fulcro in cui tutte queste forze filosofiche ed elementali collidono. Il resto del multiverso è definito in relazione al Piano Materiale.
+
+# Categorie Planari
+I piani si raggruppano in:
+- **Piano Materiale e i Suoi Echi:** La Selva Fatata e la Coltre Oscura sono riflessi del piano materiale.
+- **Piani di Transizione:** Il Piano Etereo e il Piano Astrale sono piani senza particolari tratti distintivi che collegano gli altri piani tra loro.
+- **Piani Interni:** I 4 Piani Elementali (Acqua, Aria, Fuoco, Terra) e il Caos Elementale in cui sono immersi dono i piani interni.
+- **Piani Esterni:** I 16 Piani Esterni corrispondono agli 8 allineamenti non neutrali e alle sfumature di differenze filosofiche tra essi.
+- **Piano Negativo e Piano Positivo:** Questi piani abbracciano il resto del cosmo, alimentando tutti gli altri piani con le forze pure della vita e della morte che costituiscono la base fondamentale del multiverso.
+
+# Viaggi Planari
+Il viaggio da un piano d'esistenza all'altro potrebbe obbligare gli avventurieri ad affrontare guardiani soprannaturali e sopportare varie traversie. La natura del viaggio e le prove da superare dipendono anche dal metodo di viaggio e dal fatto che gli avventurieri utilizzino un portale magico o un incantesimo per spostarsi.
+
+### Portali Planari
+*Portale* è un termine generico che indica un collegamento interplanare stazionario che lega un punto specifico di un piano a un luogo specifico di un altro piano. Alcuni portali sono soglie da varcare, che funzionano come una finestra aperta o a un passaggio velato di nebbia (tipo Portal e le porte dei boss FromSoftware rispettivamente), mentre altri sono dei luoghi che esistono su più piani simultaneamente o sono in grado di traslare da un piano all'altro; ad esempio, gli avventurieri potrebbero salire a bordo di una nave volante nel Piano Materiale che esiste allo stesso tempo nel Mechanus, e dunque sbarcare in questo piano piuttosto che in quello Materiale. 
+
+La maggior parte dei portali si trova in luoghi remoti, che presentano somiglianze tematiche col luogo a cui conducono. Sono inoltre spesso sorvegliati da guardiani che si occupano di impedire ai soggetti indesiderati di attraversarli.
+
+Un portale può anche richiedere dei requisiti per essere aperto. I più comuni sono:
+- **Temporale:** Il portale si apre solo in alcuni momenti particolari, ad esempio durante una Luna piena sul Piano Materiale, o quando le stelle si trovano in una posizione particolare, e quando si apre resta solitamente aperto per un periodo di tempo limitato.
+- **Situazionale:** Il portale si apre solo in seguito al soddisfacimento di una condizione particolare, ad esempio in una notte limpida, durante la pioggia, o quando un certo incantesimo viene lanciato nelle sue vicinanze.
+- **Casuale:** Il portale si apre per un periodo di tempo casuale, poi resta chiuso per un periodo di tempo altrettanto casuale.
+- **Parola d'Ordine:** Il portale si apre solo se viene pronunciata una parola d'ordine, che sia durante l'attraversamento della soglia, oppure prima di attraversarla. Nel secondo caso, generalmente il portale si richiude dopo un breve tempo.
+- **Chiave:** Il portale si apre solo se il viaggiatore impugna un oggetto particolare durante l'attraversamento di una soglia, oppure prima di attraversarla. Nel secondo caso, generalmente il portale si richiude dopo un breve tempo.
+
+### Incantesimi
+Esistono vari incantesimi che consentono di accedere agli altri piani di esistenza. *Spostamento planare* e *portale* possono trasportare gli avventurieri direttamente su un altro piano, con gradi variabili di precisione. *Forma eterea* consente agli avventurieri di entrare nel Piano Etereo e *proiezione astrale* permette loro di proiettarsi sul Piano Astrale e da lì di raggiungere i Piani Esterni.
+
+- **Spostamento Planare:** Questo incantesimo ha due limiti importanti. Il primo è la sua componente materiale: una piccola verga biforcuta del giusto metallo (dipendentemente dal piano da raggiugnere), che deve vibrare a una frequenza associata alla destinazione planare. Questa è costosa da fabbricare e i materiali corretti da usare sono tanto individuabili quanto la destinazione è frequentata. Ad esempio, poche persone desiderano recarsi volontariamente nelle profondità della Gehenna, dunque saranno in pochi a sapere quali materiali sono necessari per un viaggio tale.
+  
+  Inoltre, l'incantesimo non invia l'incantatore in un luogo specifico, a meno che esso non possieda info specializzate come la sequenza di simboli di un cerchio di teletrasporto situata su un altro piano, che consente all'incantatore di raggiungerlo direttamente. Tali conoscenze, tuttavia, sono ancora più difficili da reperire delle componenti per la verga biforcuta. Altrimenti, l'incantesimo trasporta l'incantatore in un luogo casuale nelle vicinanze del punto desiderato. Ovunque gli avventurieri arrivino, probabilmente dovranno comunque intraprendere un viaggio successivo al trasporto planare per raggiungere il loro obiettivo.
+
+- **Portale:** Apre un portale collegato a un punto specifico su un altro piano di esistenza. L'incantesimo offre una scorciatoia, aggirando buona parte delle traversie che normalmente ostacolerebbero il viaggio. Ma questo incantesimo di 9° livello è fuori dalla portata di molti personaggi ad eccezione dei più potenti e non fa nulla per negare gli ostacoli che attendono gli avventurieri a destinazione. Inoltre, l'incantesimo non è infallibile. Una divinità, un signore dei demoni o un'altra potente entità può impedire a un portale del genere di aprirsi all'interno del suo dominio.
+
+
+# Piano Astrale
+È il regno dei pensieri e dei sogni, dove ci si reca in forma di anime disincarnate per raggiungere i Piani Esterni. È un vasto mare argentato, ovunque identico, con sbuffi turbinanti di nebbia bianca e grigiastra tra scintille di luce simili a stelle lontane. Per la maggior parte, il Mare Astrale è una distesa vuota, interrotta di tanto in tanto dal cadavere pietrificato di una divinità o da frammenti di roccia fluttuanti. Più comuni sono le pozze di colore, cioè pozze magiche di luce colorata che risplendono e girano su se stesse, similmente a grandi monete radiose.
+
+Nel Piano Astrale non si invecchia e non si soffrono fame e sete. Per questo, gli umanoidi che vivono in questo piano (es. i githyanki) fondano avamposti sugli altri piani, in modo che i loro figli possano crescere fino alla maturità. Un viaggiatore sul Piano Astrale può muoversi semplicemente pensando di muoversi. In combattimento, tuttavia, la velocità base sul terreno di una creatura è
+$$
+v_{base} = (90 + INT)\text{ cm}
+$$
+
+. Più una creatura è intelligente, dunque, più facilmente riuscirà a controllare i suoi movimenti tramite un atto di volontà.
+
+### Proiezione Astrale
+Attraversare il Piano Astrale tramite l'incantesimo *proiezione astrale* richiede che la coscienza dell'incantatore sia proiettata sul piano di destinazione, solitamente in cerca di un portale che conduca al Piano Esterno da visitare. Poiché i Piani Esterni sono sia stati spirituali che luoghi fisici, questo consente di manifestarsi in un Piano Esterno come se si avesse viaggiato fisicamente fino a quel luogo, ma in sogno. La morte sul Piano Astrale o sul Piano Esterno di destinazione non provoca nessun danno. Viceversa, la morte può essere provocata dalla rescissione del cordone argentato di un viaggiatore sul Piano Astrale o dalla morte del suo corpo fisico, inerme sul Piano Materiale durante la proiezione astrale.
+
+Pochi oggetti possono recidere un cordone argentato: uno degli effetti più comuni in grado di farlo è il vento psichico. Anche le spade d'argento dei githyanki possiedono queste capacità. Un personaggio che si reca fisicamente sul Piano Astrale (tramite l'incantesimo *spostamento planare* o uno dei rari portali che lo collegano al Piano Materiale) non ha alcun cordone argentato
+
+### Pozze di Colore
+I portali che conducono dal Piano Astrale agli altri piani sono dischi bidimensionali dai colori sgargianti di diametro
+$$
+D=(1d6\cdot 3)\text{ m}
+$$
+. Questi portali possono essere identificato dai colori e per trovare la pozza desiderata servono $1d4\cdot 10$ ore di viaggio.
+
+
+|  d20  | Piano di destinazione | Pozza di Colore   |
+| :---: | --------------------- | ----------------- |
+|   1   | Ysgard                | Indaco            |
+|   2   | Limbo                 | Nero Pece         |
+|   3   | Pandemonium           | Magenta           |
+|   4   | L'Abisso              | Ametista          |
+|   5   | Carceri               | Oliva             |
+|   6   | Ade                   | Ruggine           |
+|   7   | Gehenna               | Marrone rossastro |
+|   8   | I Nove Inferi         | Rubino            |
+|   9   | Acheronte             | Rosso fuoco       |
+|  10   | Mechanus              | Azzurro diamante  |
+|  11   | Arcadia               | Zafferano         |
+|  12   | Monte Celestia        | Oro               |
+|  13   | Bytopia               | Ambra             |
+|  14   | Elysium               | Arancione         |
+|  15   | Terre Bestiali        | Verde smeraldo    |
+|  16   | Arborea               | Blu zaffiro       |
+|  17   | Terre Esterne         | Cuoio             |
+|  18   | Piano Etereo          | Spirale bianca    |
+| 19-20 | Piano Materiale       | Argento           |
+
+### Vento Psichico
+Non è un vento fisico come quello del Piano Materiale, ma una tempesta del pensiero che flagella le menti dei viaggiatori.
+È composto da ricordi perduti, idee dimenticate, riflessioni distratte e paure inconscie, tutti concetti mentali fuggiti sul Piano Astrale per unirsi a questa potente forza.
+
+È annunciato da un rapido oscurarsi del cielo, che dopo pochi round rende l'area buia come una notte senza Luna. Con lo scurirsi del cielo, il viaggiatore si sente sempre più scosso e sferzato come se il piano stesso si stesse ribellando al Vento, che se ne va con la stessa rapidità con cui è arrivato, ritornando il cielo alla sua normalità in pochi round. Un gruppo di viaggiatori che rimane unito subisce lo stesso effetto locale. Ogni viaggiatore influenzato dal vento deve effettuare anche un tiro salvezza su Intelligenza con CD 15; se lo fallisce, subisce anche l'effetto mentale. Si tira un d20 per due volte e si consulta la tabella sottostante per determinare l'effetto locale e quello mentale.
+
+|   d20   | Effetto Locale                                                                         |
+| :-----: | -------------------------------------------------------------------------------------- |
+|   1-8   | Deviazione: si aggiungono 1d6 ore al tempo di viaggio                                  |
+|  9-12   | Spinta fuori percorso: si aggiungono 3d10 ore al tempo di viaggio                      |
+|  13-16  | Smarrimento: alla fine del viaggio, ci si trova in un luogo diverso dalla destinazione |
+|  17-20  | Spinto attraverso una Pozza di Colore su un piano casuale                              |
+| **d20** | **Effetto Mentale**                                                                    |
+|   1-8   | Stordito per 1 min: alla fine di ogni turno tiro salvezza per terminare l'effetto      |
+|  9-10   | Follia temporanea                                                                      |
+|  11-12  | 11 (2d10) danni psichici                                                               |
+|  13-16  | 22 (4d10) danni psichici                                                               |
+|  17-18  | Follia duratura                                                                        |
+|  19-20  | Privo di sensi per 5 (1d10) min: termina subendo danni o con azione aiuto              |
+
+### Incontri sul Piano Astrale

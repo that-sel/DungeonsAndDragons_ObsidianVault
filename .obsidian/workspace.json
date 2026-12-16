@@ -4,6 +4,24 @@
     "type": "split",
     "children": [
       {
+        "id": "77214ebe12bee76e",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "d440b1065e1c11fe",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "Rulebooks/5e/Guida del Dungeon Master.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "Guida del Dungeon Master"
+            }
+          }
+        ]
+      },
+      {
         "id": "d6754e8b36aecbf2",
         "type": "tabs",
         "children": [
@@ -13,12 +31,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Campaigns/Xyvalar/Worldbuilding/Worldbuilding.md",
+                "file": "Planes of existence/Piani di Esistenza.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Worldbuilding"
+              "title": "Piani di Esistenza"
             }
           }
         ]
@@ -186,18 +204,18 @@
       "bases:Create new base": false
     }
   },
-  "active": "eccaccb74dc738f8",
+  "active": "91017e27e69026df",
   "lastOpenFiles": [
+    "Rulebooks/5e/Guida del Dungeon Master.pdf",
+    "Planes of existence/Piani di Esistenza.md",
+    "Campaigns/Xyvalar/Worldbuilding/Worldbuilding.md",
     "Rulebooks/5e/Expansions/Guida omnicomprensiva di Xanathar.pdf",
     "Rulebooks/5e/Expansions/Calderone omnicomprensivo di Tasha.pdf",
-    "Rulebooks/5e/Guida del Dungeon Master.pdf",
     "Rulebooks/5e/Expansions/Volo’s Guide to Monsters.pdf",
     "Rulebooks/5e/Expansions/Tasha's Cauldron of Everything.pdf",
     "Rulebooks/5e/Manuale del Giocatore.pdf",
     "Rulebooks/5e/Manuale dei Mostri.pdf",
-    "Planes of existence/Planes of existence.md",
     "Rulebooks/5e/Dungeon Master's Guide.pdf",
-    "Campaigns/Xyvalar/Worldbuilding/Worldbuilding.md",
     "Campaigns/Xyvalar/Timeline and random notes.canvas",
     "Planes of existence/images/great_wheel_cosmology.png",
     "Il.md",
