@@ -4,19 +4,19 @@ Piano di Esistenza, Universo, Dominio, Dimensione. Tutti diversi modi di chiamar
 ###### **Elytharion**:
 All'interno di un Reame, sono immortali a meno che non siano uccisi da altri Elytharion.
 Traggono la loro forza vitale dall'esistenza di un Reame che li ospiti, solitamente uno creato da loro, ma un Reame puo' anche essere conquistato dai precedenti abitanti.
-A livello di dimensioni, sono [[Campaigns/Xyvalar/Useful stuff/Size Chart|Gargantuan]].
+A livello di dimensioni, sono [[Campagne/Xyvalar/Roba utile/Size Chart|Gargantuan]].
 
-###### **[[Campaigns/Xyvalar/Worldbuilding/Veylthar]]**:
+###### **[[Campagne/Xyvalar/Worldbuilding/Veylthar]]**:
 Sono Elytharion che vivono cercando Reami da creare per potersi sostenere, alla ricerca di quello che riterranno il Reame Perfetto.
 Nessuno sa quali siano i criteri secnodo il quali un Reame sarebbe Perfetto, tranne loro (*Xyvalar* e' il Reame Perfetto).
 
-###### **[[Campaigns/Xyvalar/Worldbuilding/Naevaris]]**:
+###### **[[Campagne/Xyvalar/Worldbuilding/Naevaris]]**:
 Come i *Veylthar*, vivono cercando Reami. Invece di crearli, pero', i *Naevaris* vivono per la conquista. Conquistando un Reame, convertono le entita' Divine che li popolano in altri *Naevaris* e tramutano i mortali che abitano i pianeti del Reame nei loro minion, e viaggiano nel Vuoto tra i Reami per trovarne altri gia' creati e popolati da conquistare per estendere il loro Impero.
 
 ###### **Lingua degli Elytharion:**
 Lingua parlata dagli Elytharion. non ha effettivamente un nome e nessuno degli Elytharion sa quando sia effettivamente nata o chi l'abbia inventata
 ###### **Xivu:**
-Elfa delle [[Campaigns/Xyvalar-uni/Worldbuilding/Worldbuilding#**Foreste Narda **|Foreste Narda]], da giovane svolgeva spesso mansioni in giro per la sua comunità, come creare giochi per i bambini, o potare gli alberi per renderli più forti. Quando non era presa da queste attività, si dedicava allo studio delle arti arcane, della musica e della scultura, oltre ad addestrarsi nell'uso dell'arco e della lama. Un giorno, tornando dalla foresta dove aveva raccolto gli ingredienti per le sue magie, le si parò davanti lo spettacolo più terribile della sua vita. Il fuoco avvolgeva la sua casa, e la casa accanto, e quella accanto ancora. Tutto il villaggio bruciava, e gli alberi cadevano.
+Elfa delle [[Campagne/Xyvalar-uni/Worldbuilding/Worldbuilding#**Foreste Narda **|Foreste Narda]], da giovane svolgeva spesso mansioni in giro per la sua comunità, come creare giochi per i bambini, o potare gli alberi per renderli più forti. Quando non era presa da queste attività, si dedicava allo studio delle arti arcane, della musica e della scultura, oltre ad addestrarsi nell'uso dell'arco e della lama. Un giorno, tornando dalla foresta dove aveva raccolto gli ingredienti per le sue magie, le si parò davanti lo spettacolo più terribile della sua vita. Il fuoco avvolgeva la sua casa, e la casa accanto, e quella accanto ancora. Tutto il villaggio bruciava, e gli alberi cadevano.
 In quella casa c'era tutto ciò che lei era. Non aveva più nulla.
 Le lacrime iniziavano a sfilarle le guance e singhiozzi abbandonavano la sua bocca senza fare rumore. Cadendo in ginocchio, si prese il volto fra le mani, poi sentì ua voce.
 "...Non piangere, luce mia... Hai un così bel viso... Sarebbe un... peccato..."
@@ -29,7 +29,7 @@ Con uno scatto, Xivu lo afferrò mentre cadeva e lo accompagnò a terra.
 Da finire. In sostanza non avendo più nulla ha anche hn crollo psicotico e pur di sopravvivere diventa una mercenaria, anche pk jnizia a volersi vendicare controcchi le ha bruciato il villaggio, e le danno da uccidere il personaggio di nunzio, viaggiano insieme poi si separano e lei va alla repubblica Direttoriale di Auroria per motivi che ti devi inventare
 
 ###### **Foreste Narda:**
-[[Campaigns/Xyvalar/Worldbuilding/Worldbuilding#**Domini Elfici **|Dominio Elfico]] a sud dell'Impero di Solaria, ospita diverse Comunità elfiche (solitamente a struttura matriarcale), sparse nelle foreste della zona, nelle valli e sulle montagne. Da una di questte comunità viene anche Xivu.
+[[Campagne/Xyvalar/Worldbuilding/Worldbuilding#**Domini Elfici **|Dominio Elfico]] a sud dell'Impero di Solaria, ospita diverse Comunità elfiche (solitamente a struttura matriarcale), sparse nelle foreste della zona, nelle valli e sulle montagne. Da una di questte comunità viene anche Xivu.
 
 ###### **Queenstorm:**
 Leggendario galeone pirata che batte bandiera nei mari del nord.
@@ -41,7 +41,7 @@ Nessuno sa chi sia il capitano della *Queenstorm*, e nessuno conosce il suo vero
 
 Un antico oracolo marinaresco racconta che un giorno un pirata abbastanza audace da affrontare la *Queenstorm* riuscirà a spezzare la sua maledizione. Ma per farlo, dovrà prima sopravvivere alla tempesta, ingannare l’equipaggio e reclamare il timone della nave. Solo allora il veliero cambierà padrone e le acque del nord torneranno a essere sicure, almeno fino a quando la leggenda non riprenderà vita.
 
-La leggenda è cresciuta nel tempo, ed esiste una [[Campaigns/Xyvalar/Worldbuilding/Canzoni#**Queenstorm**|canzone pirata]] che racconta il desiderio dei giovani marinai di conquistare la *Queenstorm*.
+La leggenda è cresciuta nel tempo, ed esiste una [[Campagne/Xyvalar/Worldbuilding/Canzoni#**Queenstorm**|canzone pirata]] che racconta il desiderio dei giovani marinai di conquistare la *Queenstorm*.
 
 ![[Campaigns/Xyvalar/Worldbuilding/Queenstorm.jpg]]
 La *Queenstorm*

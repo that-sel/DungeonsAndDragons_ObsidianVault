@@ -1,7 +1,7 @@
 Per info riguardo alla geografia fare riferimento allla mappa fisica e politica
 ### 1. Impero di Solaria
 - **Bandiera:**
-![[bandiera_solaria.png]]
+![[Campagne/Xyvalar/Roba utile/bandiera_solaria.png]]
 - **Tipo di Nazione:** Impero
 - **Governo:** Monarca assoluto; al vertice l’Imperatore
 - **Governante:** Imperatore Gaius Septimus Valerianus
@@ -22,7 +22,7 @@ Per info riguardo alla geografia fare riferimento allla mappa fisica e politica
 ---
 ### 2. Regno di Nordfell
 - **Bandiera:**
-![[bandiera_nordfell.png]]
+![[Campagne/Xyvalar/Roba utile/bandiera_nordfell.png]]
 - **Tipo di Nazione:** Regno
 - **Governo:** Monarchia ereditaria
 - **Governante:** Re Ignivar il Fulgente
@@ -42,7 +42,7 @@ Per info riguardo alla geografia fare riferimento allla mappa fisica e politica
 ---
 ### 3. Repubblica Direttoriale di Auroria
 - **Bandiera:**
-![[bandiera_auroria.png]]
+![[Campagne/Xyvalar/Roba utile/bandiera_auroria.png]]
 - **Tipo di Nazione:** Repubblica Democratica Direttoriale
 - **Governo:** Senato eletto tramite voto popolare e Consiglio Direttoriale (12 persone) eletto dal Senato
 - **Motto:** *La verità è la nostra luce* (in Comune)
@@ -60,7 +60,7 @@ Per info riguardo alla geografia fare riferimento allla mappa fisica e politica
 ---
 ### 4. Oligarchia di Verdantis 
 - **Bandiera:**
-![[bandiera_verdantis.png]]
+![[Campagne/Xyvalar/Roba utile/bandiera_verdantis.png]]
 - **Tipo di Nazione:** Oligarchia
 - **Governo:** Consiglio formato da anziani e influenti famiglie mercantili
 - **Governanti:** Il Consiglio di Verdantis, composto da rappresentanti delle principali casate e corporazioni

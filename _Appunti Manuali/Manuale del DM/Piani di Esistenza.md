@@ -170,3 +170,52 @@ Sono luoghi nel Piano Materiale ma dotati di un analogo pressoché identico nell
 I Crocevia Fatati seguono le stesse regole dei portali, e potrebbero chiudersi permanentemente se il terreno su uno dei due lati viene drasticamente alterato (ad esempio, se il Crocevia è una radura e nel Piano Materiale vi viene eretto un castello).
 
 ### Magia della Selva Fatata
+Nella Selva Fatata, il tempo scorre diversamente rispetto al Piano Materiale, in modo non prevedibile per un viaggiatore. Può succede anche che i ricordi della visita nella Selva siano distorti.
+- **Perdita di memoria:** Quando una creatura esce dalla Selva, deve fare un tirpo salvezza su WIS CD 10. Le creature fatate e le creature dotate del tratto *Retaggio Fatato* superano automaticamente questo tiro salvezza. Una creatura che fallisce il tiro salvezza non ricorda nulla del tempo trascorso nella Selva, mentre una che lo supera manterrà i suoi ricordi intatti, ma un po' vaghi. Qualsiasi incantesimo in grado di porre fine a una maledizione può ripristinare i ricordi perduti.
+- **Distorsione temporale:** I personaggi che trascorrono un determinato tempo nella Selva potrebbero scoprire, al loro ritorno, che nel resto del multiverso è trascorso più o meno tempo. Ogni volta che una creatura o un gruppo di creature lascia la Selva Fatata dopo avervi trascorso almeno 1 giorno, il DM può scegliere la distorsione temporale che torna più utile alla sua campagna oppure tirare sulla tabella sottostante. Un incantesimo *desiderio* può rimuovere l'effetto della distorsione su un massimo di dieci creature. Alcuni potenti folletti sono dotati della capacità di conferire tali desideri e possono farlo se i beneficiari accettano di sottoporsi a un incantesimo *costrizione* e di completare una missione dopo che l'incantesimo *desiderio* è stato lanciato.
+
+|  d20  | Risultato                    |
+| :---: | ---------------------------- |
+|  1-2  | I giorni diventano minuti    |
+|  3-6  | I giorni diventano ore       |
+| 7-13  | Nessun cambiamento           |
+| 14-17 | I giorni diventano settimane |
+| 18-19 | I giorni diventano mesi      |
+|  20   | I giorni diventano anni      |
+
+# Coltre Oscura
+Nota anche come Piano delle Ombre, è una dimensione di tonalità bianche, nere, e grigie, dove i colori sono svaniti. È un luogo di oscurità che odia la luce, con un cielo nero senza Sole, Luna, o stelle.
+
+La Coltre Oscura si sovrappone al Piano Materiale in modo analogo e opposto a come fa la Selva Fatata: gli elementi del territorio presenti sul Piano Materiale sono riconoscibili nella Coltre Oscura, ma sono distorti e deformati. Questo piano è infestato da draghi d'ombra e creature non morte di vario tipo, nonché da molte altre creature che prosperano nelle tenebre, come i manti assassini e i mantiscuri.
+
+### Crocevia delle Ombre
+Simili ai Crocevia Fatati, sono luoghi in cui il velo tra il Piano Materiale e il Piano delle Ombre si è assottigliato, permettendo il passaggio dall'uno all'altro. Una massa di ombre nell'angolo di una cripta polverosa o una tomba spalancata potrebbero essere dei crocevia delle ombre. Si formano nei luoghi tetri, dove aleggiano gli spiriti o il fetore della morte, come i campi di battaglia, i cimiteri e i mausolei. Si manifestano solo nell'oscurità e si richiudono non appena sfiorati dalla luce.
+
+### Domini del Terrore
+Negli angoli remoti della Coltre Oscura è facile imbattersi in alcuni semipiani controllati da creature maledette e votate al male. Il più noto di questi semipiani è la vallata di Barovia, sovrastata dal Castello Ravenloft e governata dal Conte Strahd von Zarovich, il primo vampiro. Questi domini furono creati da esseri della Coltre chiamati Poteri Oscuri come prigione per questi "signori oscuri", ma, per crudeltà o per noncuranza, in questi domini sono finiti intrappolati anche molti mortali innocenti.
+
+### Disperazione della Coltre Oscura
+La Coltre Oscura è pervasa da un 'atmosfera malinconica. Le incursioni prolungate in questo piano possono trascinare i personaggi nella disperazione. Quando il DM lo ritiene appropriato (ma non più di una volta al giorno), può richiedere a un personaggio che non sia originario della Coltre Oscura un tiro salvezza su WIS CD 10. Fallendo, quel personaggio cede alla disperazione e si tira un d6 per determinare gli effetti, usando la tabella sottostante. Il DM può sostituire gli effetti della disperazione con altri effetti di sua creazione.
+
+| d6  | Effetto                                                                                                                                                                     |
+| :-: | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 1-3 | **Apatia:** svantaggio sui tiri salvezza contro morte e alle prove per l'iniziativa, e ottiene il difetto "Non credo di poter fare la differenza per niente e per nessuno." |
+| 4-5 | **Terrore:** svantaggio su tutti i tiri salvezza, e ottiene il difetto "Sono convinto che questo luogo finirà per uccidermi."                                               |
+|  6  | **Follia:** svantaggio alle prove e ai tiri salvezza su INT, WIS, CHAR, e ottiene il difetto "Non riesco più a distinguere ciò che è reale da ciò che non lo è."            |
+Se un personaggio è già soggetto a un effetto di disperazione e fallisce un tiro salvezza, il nuovo effetto di disperazione si sostituisce a quello vecchio. Una volta per riposo lungo, il personaggio può tentare di riscuotersi dalla disperazione con un tiro salvezza su WIS DC 15. Un incantesimo *calmare emozioni* rimuove la disperazione, così come qualsiasi incantesimo o effetto magico in grado di rimuovere una maledizione.
+
+
+# Piani Interni
+Circondano e avviluppano il Piano Materiale e i suoi Echi, fornendo le sostanze elementali grezze di cui sono fatti tutti i mondi. I quattro Piani Elementali (Acqua, Aria, Fuoco e Terra) formano un anello attorno al Piano Materiale, sospeso all'interno di un reame instabile noto come il Caos Elementale. Questi piani sono collegati fra loro, e le regioni di confine tra l'uno e l'altro sono spesso descritte come piani a se stanti.
+
+Ai loro margini più interni, dove sono più vicini al Piano Materiale (in senso concettuale), assomigliano a certe sue aree. I quattro elementi si mescolano assieme come accade sul Piano Materiale, formando terre, mari e cieli. L'elemento dominante esercita tuttavia una forte influenza sull'ambiente, riflettendone le qualità fondamentali.
+
+Gli abitanti di questi piani elementali includono aarakocra, azer, testuggini dragone, gargoyle, geni, mephit, salamandre, e xorn. Alcuni sono originari del Piano Materiale e tutti possono recarsi su di esso e ivi sopravvivere.
+
+Allontanandosi dal Piano Materiale, i Piani Interni diventano sempre più ostili e nelle regioni più esterne gli elementi esistono nella loro forma più pura, rendendo rarissima ogni sostanza straniera (cioè diversa dall'elemento dominante); ad esempio, nelle propaggini più lontane del Piano del Fuoco, la terra sarà praticamente impossibile da trovare. Queste aree sono anche meno conosciute, quindi quando si parla del Piano del Fuoco, per esempio, ci si riferisce solitamente alla regione di confine con il Piano Materiale.
+Le regioni esterne sono dominate soprattutto da spiriti elementali a malapena riconoscibili come creature. Qui solitamente risiedono le creature chiamate elementali, tra cui i Principi Elementali del Male (esseri primordiali di pura furia elementale) e gli spiriti elementali che gli incantatori possono vincolare. Sui loro piani d'origine, non hanno bisogno di cibo o altre sostanze, in quanto sono alimentati dalle stesse energie elementali che li permeano.
+
+### Caos Elementale
+Alle estremità più remote dei Piani Elementali, gli elementi allo stato puro si dissolvono e si mescolano in un tumulto di energie e sostanze in collisione detto Caos Elementale. Anche qua si trovano elementali, ma di solito non si trattengono a lungo. C'è chi parla di elementali ibridi originari del Caos Elementale, ma tali creature raramente vengono avvistate.
+
+### Piano del Fuoco
