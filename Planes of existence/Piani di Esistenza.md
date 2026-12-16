@@ -104,3 +104,69 @@ Non è un vento fisico come quello del Piano Materiale, ma una tempesta del pens
 |  19-20  | Privo di sensi per 5 (1d10) min: termina subendo danni o con azione aiuto              |
 
 ### Incontri sul Piano Astrale
+Gli abitanti più comuni del Piano Astrale sono i githyanki, una razza di predoni che viaggiano a bordo di agili navi astrali per massacrare i viaggiatori e saccheggiare i piani toccati dal Piano Astrale. La loro città, Tu'narath, fluttua su un frammento di roccia che è in realtà il cadavere di un dio.
+
+Quelle persone che si trattengono troppo a lungo potrebbero incontrare angeli, demoni, diavoli, megere notturne, yugoloth o altri viaggiatori planari.
+
+# Piano Etereo
+È una dimensione indistinta e immersa nella nebbia. Le sue "rive", dette Confine Etereo, si sovrappongono al Piano Materiale, ai suoi Echi, e ai Piani Interni, così che ogni luogo in quei piani corrisponda a un luogo sul Piano Etereo.
+
+In questo piano, la visibilità è limitata a 18 m e le sue profondità contengono il Profondo Etereo, una regione di foschia con visibilità limitata a 9 m. Per entrarvi, si può utilizzare l'incantesimo *spostamento planare*.
+
+Sul Piano Etereo non viene rispettata la gravità; una creatura su questo piano può muoversi in tutte le direzioni con la stessa facilità con cui cammina.
+### Confine Etereo
+Qui, un viaggiatore può osservare ogni piano a cui il Confine si sovrappone, ma questi risultano confusi e sfocati, come se si trovassero dietro a un vetro ghiacciato e deformato. Non è possibile vedere nulla di ciò che si trova oltre i 9 m di distanza sull'altro piano.
+Un viaggiatore sul piano sovrapposto non può interagire in alcun modo con uno sul Confine Etereo e gli oggetti solidi sul piano sovrapposto non ostacolano il movimento di una creatura sul Confine Etereo (fanno eccezione alcuni effetti magici, incluso ogni oggetto fatto di forza magica, e gli esseri viventi).
+
+### Profondo Etereo
+Per tutto il Profondo Etereo sono sparsi sipari dai colori vaporosi che, quando attraversati, conducono a una regione del Confine Etereo collegata a uno specifico punto di un Piano Interno e del Piano Materiale e dei suoi Echi. Il colore del sipario indica il piano il cui Confine Etereo si cela dietro di esso.
+
+| d8  | Piano             | Colore del Sipario             |
+| :-: | ----------------- | ------------------------------ |
+|  1  | Piano Materiale   | Turchese chiaro                |
+|  2  | Coltre Oscura     | Grigio cenere                  |
+|  3  | Selva Fatata      | Bianco opalescente             |
+|  4  | Piano dell'Aria   | Azzurro pallido                |
+|  5  | Piano della Terra | Marrone rossastro              |
+|  6  | Piano del Fuoco   | Arancione                      |
+|  7  | Piano dell'Acqua  | Verde                          |
+|  8  | Caos Elementale   | Miscuglio turbinante di colori |
+
+Attraversare il Profondo Etereo è diverso dal viaggiare fisicamente. Le distanze sono irrilevanti, dunque è impossibile misurare le velocità e tenere conto dello scorrere del tempo. Un viaggio attraverso il Profondo Etereo dura $1d10\cdot 10$ ore, a prescindere da partenza e destinazione. In combattimento, si presume che le creature si muovano alle loro velocità normali.
+
+### Cicloni Eterei
+Colonna serpentina che si aggira turbinando per il piano. Compare bruscamente, sradicando le forme eteree che trova sul suo cammino e trascinando i detriti per chilometri. I viaggiatori con $\text{WIS}\geq15$ ricevono $1d 4$ round di preavviso in forma di un profondo ronzio che riescono a sentire. I viaggiatori che non riescono a raggiungere un sipario o un portale che conduca altrove subiscono l'effetto del ciclone.
+
+|  d20  | Effetto                                       |
+| :---: | --------------------------------------------- |
+| 1-12  | Viaggio prolungato                            |
+| 13-19 | Spinto sul Confine Etereo di un piano casuale |
+|  20   | Scagliato sul Piano Astrale                   |
+
+Nel caso di viaggio prolungato, se almeno metà del gruppo supera un tiro salvezza su CHA con CD 15, il viaggio subisce un ritardo di 1d10 ore. Altrimenti, il tempo di viaggio è raddoppiato.
+
+### Incontri sul Piano Etereo
+La maggior parte degli incontri sul Confine Etereo coinvolge le creature del Piano Materiale i cui sensi o capacità si proiettano sul Piano Etereo. Nel Profondo Etereo, la maggior parte degli incontri coinvolge altri viaggiatori, specialmente provenienti dai Piani Interni, e qualche sporadico celestiale, immondo o folletto.
+
+
+# Selva Fatata
+Nota anche come Piano di Faerie, è un reame di eterno crepuscolo, dove luci fatate scintillanti danzano sospinte da una dolce brezza ed enormi lucciole volano ronzando tra boschi e campi. Il cielo è perennemente colorato dal crepuscolo di un Sole fisso all'orizzonte, che non sorge né tramonta mai. Le terre lontane dalle aree civilizzate dei folletti Seelie sono un groviglio di rovi e acquitrini, pullulanti di folletti Unseelie in cerca di prede.
+
+Poiché Eco del Piano Materiale, la Selva Fatata esiste parallelamente ad esso, occupando lo stesso spazio cosmologico. I territori della Selva sono copie degli stessi nel Piano Materiale, ma trasformati in forme più spettacolari: laddove nel Piano Materiale si trova un vulcano, nella Selva Fatata potrebbe trovarsi una montagna sormontata da cristalli alti come grattacieli al cui interno arde una fiamma magica, un fiume largo e fangoso sul Piano Materiale potrebbe essere rispecchiato da un magnifico ruscello limpido e tortuoso, e così via.
+
+La Selva Fatata è popolata da creature silvane come elfi, driadi, satiri, pixie e spiritelli, oltre che da creature magiche come cani intermittenti, draghi fatati, treant e unicorni. Nelle regioni più oscure vivono creature malevole come megere, maligni, goblin, ogre e giganti.
+
+### Folletti Seelie e Unseelie
+La Selva Fatata ospita le corti di due regine e la maggior parte dei folletti giura fedeltà all'una o all'altra.
+La Regina Titania e la sua Corte dell'Estate regnano sui folletti seelie, mentre la Regina dell'Aria e dell'Oscurità, sovrana della Corte del Crepuscolo, regna sui folletti unseelie. 
+
+I seelie e gli unseelie non corrispondono in modo lineare al bene e al male, anche se molti mortali finiscono per accomunarli a questi concetti, dato che molti folletti seelie sono buoni e molti unseelie sono malvagi. La loro contrapposizione deriva dall'accanita rivalità tra le loro regine e non da preoccupazioni morali astratte.
+
+Gli abitanti più brutti della Selva Fatata, come i fomorian e le megere, non appartengono quasi mai ad alcuna corte e i folletti dallo spirito più indipendente rifiutano a prescindere il concetto di corte. Talvolta le corti si muovono guerra, ma spesso competono anche in gare più o meno amichevoli e a volte finiscono per allearsi in qualche circostanza limitata e segreta.
+
+### Crocevia Fatati
+Sono luoghi nel Piano Materiale ma dotati di un analogo pressoché identico nella Selva Fatata, che generano un portale nel punto in cui i due piani si toccano. Questi portali sono solitamente luoghi e non varchi, dunque un viaggiatore, guadando uno stagno o entrando in una radura, avrà semplicemente l'impressione di essere giunto nella Selva con un passo. A un osservatore parrà invece che il viaggiatore sia scomparso da un momento all'altro.
+
+I Crocevia Fatati seguono le stesse regole dei portali, e potrebbero chiudersi permanentemente se il terreno su uno dei due lati viene drasticamente alterato (ad esempio, se il Crocevia è una radura e nel Piano Materiale vi viene eretto un castello).
+
+### Magia della Selva Fatata
