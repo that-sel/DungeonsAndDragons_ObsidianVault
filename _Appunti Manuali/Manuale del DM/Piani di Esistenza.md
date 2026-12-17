@@ -219,3 +219,26 @@ Le regioni esterne sono dominate soprattutto da spiriti elementali a malapena ri
 Alle estremità più remote dei Piani Elementali, gli elementi allo stato puro si dissolvono e si mescolano in un tumulto di energie e sostanze in collisione detto Caos Elementale. Anche qua si trovano elementali, ma di solito non si trattengono a lungo. C'è chi parla di elementali ibridi originari del Caos Elementale, ma tali creature raramente vengono avvistate.
 
 ### Piano del Fuoco
+Il fuoco rappresenta vigore, passione, e cambiamento. Può essere crudele, capriccioso e distruttivo, ma riflette anche la luce dell'ispirazione, la compassione, e il desiderio.
+
+Allo zenith del cielo dorato si trova un Sole fiammeggiante che sorge e tramonta in un ciclo di 24 ore, di colore bianco a mezzogiorno e rosso scuro a mezzanotte, quindi le ore più buie sono comunque illuminate di un rosso crepuscolare. Poiché a mezzogiorno la luce è praticamente accecante, la maggior parte delle attività nella Città d'Ottone si svolge durante le ore buie.
+
+L'aria è respirabile, ma il meteo è caratterizzato da venti impetuosi carichi di cenere, dunque le creature non originarie di questo piano devono coprirsi occhi e bocca per evitarla. Gli efreet usano la magia per tenere le tempeste lontane dalla Città d'Ottone, ma altrove il vento è sempre forte e può essere intenso quanto un uragano.
+
+Le temperature sono paragonabili a quelle di un deserto caldo nel Piano Materiale. Più ci si addentra nel piano, più l'acqua diventa rara e, da un certo punto in poi, il piano non ne contiene più alcuna fonte.
+
+- Il piano è dominato dalle **Desolazioni di Cenere**, un deserto di cenere e tizzoni ardenti solcato da fiumi di lava, popolato da bande di salamandre che si danno battaglia a vicenda, depredano gli avamposti degli azer e si tengono a debita distanza dagli efreet. Qua e là per la distesa desertica spuntano anche alcune rovine di civiltà dimenticate del passato.
+- Una catena di vulcani, le **Fontane della Creazione**, è la dimora degli azer. Questi picchi partono dai confini con il Piano della Terra e costeggiano le Desolazioni di Cenere. Ai confini del Piano, dove vengono anche chiamate il Piano del Magma, vi dimorano giganti del fuoco e draghi rossi, oltre a varie creature dai piani vicini.
+- La lava che sgorga dalle Fontane della Creazione e scorre verso il Piano dell'Aria si riversa in un grande mare di lava detto **Mare di Fuoco**, solcato dalle navi di ottone degli efreet e degli azer e puntellato di isole di ossidiana e di basalto, ospitanti rovine o tane di draghi rossi. Sulle rive di questo mare si erge la Città d'Ottone
+
+![[piano_del_fuoco.jpg | Mappa del Piano del Fuoco]]
+
+#### La Città d'Ottone
+È la leggendaria città degli efreet, le cui guglie e lura metalliche ne riflettono la natura gloriosa e crudele. Ogni cosa in questa città sembra animata da fiamme guizzanti che rispecchiano l'energia vibrante del luogo. Nel cuore della città si trova il torreggiante Palazzo di Brace, dove il tirannico sultano degli efreet regna supremo, circondato dalla casta nobile e dai suoi schiavi, guardiani, e leccapiedi.
+
+
+
+Se è possibile acquistare un oggetto magico, è estremamente probabile trovarlo in vendita alla Città d'Ottone, ma spesso il prezzo è in favori, che gli efreet amano riscuotere (specialmente quando hanno il coltello dalla parte del manico in un negoziato).
+
+
+### Piano dell'Acqua
