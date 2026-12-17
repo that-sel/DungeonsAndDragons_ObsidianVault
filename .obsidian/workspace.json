@@ -13,7 +13,7 @@
             "state": {
               "type": "pdf",
               "state": {
-                "file": "_Manuali/5e/Guida del Dungeon Master.pdf"
+                "file": "_Manuali/D&D/Guida del Dungeon Master.pdf"
               },
               "icon": "lucide-file-text",
               "title": "Guida del Dungeon Master"
@@ -31,7 +31,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "_Appunti Manuali/Manuale del DM/Piani di Esistenza.md",
+                "file": "_Appunti Manuali/D&D/Manuale del DM/Piani di Esistenza.md",
                 "mode": "source",
                 "source": false
               },
@@ -206,23 +206,23 @@
   },
   "active": "91017e27e69026df",
   "lastOpenFiles": [
-    "_Appunti Manuali/Manuale del DM/img/piano_del_fuoco.jpg",
-    "_Manuali/5e/Guida del Dungeon Master.pdf",
-    "_Appunti Manuali/Manuale del DM/Piani di Esistenza.md",
+    "_Manuali/D&D/Guida del Dungeon Master.pdf",
+    "_Appunti Manuali/D&D/Manuale del DM/Piani di Esistenza.md",
+    "_Appunti Manuali/Daggerheart",
+    "_Appunti Manuali/D&D",
+    "_Manuali/Daggerheart",
+    "_Appunti Manuali/D&D/Manuale del DM/img/piano_del_fuoco.jpg",
     "Campagne/Xyvalar-uni/Timeline + appunti random.canvas",
     "Campagne/Xyvalar/Worldbuilding/Calendario di Xyvalar.md",
     "Campagne/Xyvalar/Timeline + appunti random.canvas",
-    "_Appunti Manuali/Manuale del DM/img/great_wheel_cosmology.png",
-    "_Appunti Manuali/Manuale del DM",
+    "_Appunti Manuali/D&D/Manuale del DM/img/great_wheel_cosmology.png",
+    "_Appunti Manuali/D&D/Manuale del DM",
     "_Appunti Manuali/Manuale del Giocatore",
     "Campagne/Xyvalar/Worldbuilding/Worldbuilding.md",
-    "_Manuali/5e/Espansioni/Guida omnicomprensiva di Xanathar.pdf",
-    "_Manuali/5e/Espansioni/Calderone omnicomprensivo di Tasha.pdf",
-    "_Manuali/5e/Espansioni/Volo’s Guide to Monsters.pdf",
+    "_Manuali/D&D/Espansioni/Guida omnicomprensiva di Xanathar.pdf",
+    "_Manuali/D&D/Espansioni/Calderone omnicomprensivo di Tasha.pdf",
+    "_Manuali/D&D/Espansioni/Volo’s Guide to Monsters.pdf",
     "Rulebooks/5e/Expansions/Tasha's Cauldron of Everything.pdf",
-    "_Manuali/5e/Manuale del Giocatore.pdf",
-    "_Manuali/5e/Manuale dei Mostri.pdf",
-    "Rulebooks/5e/Dungeon Master's Guide.pdf",
     "Il.md",
     "Welcome.md"
   ]

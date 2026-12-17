@@ -218,6 +218,7 @@ Le regioni esterne sono dominate soprattutto da spiriti elementali a malapena ri
 ### Caos Elementale
 Alle estremità più remote dei Piani Elementali, gli elementi allo stato puro si dissolvono e si mescolano in un tumulto di energie e sostanze in collisione detto Caos Elementale. Anche qua si trovano elementali, ma di solito non si trattengono a lungo. C'è chi parla di elementali ibridi originari del Caos Elementale, ma tali creature raramente vengono avvistate.
 
+![[piani_interni.jpg | Mappa concettuale dei Piani Interni]]
 ### Piano del Fuoco
 Il fuoco rappresenta vigore, passione, e cambiamento. Può essere crudele, capriccioso e distruttivo, ma riflette anche la luce dell'ispirazione, la compassione, e il desiderio.
 
@@ -229,9 +230,7 @@ Le temperature sono paragonabili a quelle di un deserto caldo nel Piano Material
 
 - Il piano è dominato dalle **Desolazioni di Cenere**, un deserto di cenere e tizzoni ardenti solcato da fiumi di lava, popolato da bande di salamandre che si danno battaglia a vicenda, depredano gli avamposti degli azer e si tengono a debita distanza dagli efreet. Qua e là per la distesa desertica spuntano anche alcune rovine di civiltà dimenticate del passato.
 - Una catena di vulcani, le **Fontane della Creazione**, è la dimora degli azer. Questi picchi partono dai confini con il Piano della Terra e costeggiano le Desolazioni di Cenere. Ai confini del Piano, dove vengono anche chiamate il Piano del Magma, vi dimorano giganti del fuoco e draghi rossi, oltre a varie creature dai piani vicini.
-- La lava che sgorga dalle Fontane della Creazione e scorre verso il Piano dell'Aria si riversa in un grande mare di lava detto **Mare di Fuoco**, solcato dalle navi di ottone degli efreet e degli azer e puntellato di isole di ossidiana e di basalto, ospitanti rovine o tane di draghi rossi. Sulle rive di questo mare si erge la Città d'Ottone
-
-![[piano_del_fuoco.jpg | Mappa del Piano del Fuoco]]
+- La lava che sgorga dalle Fontane della Creazione e scorre verso il Piano dell'Aria si riversa in un grande mare di lava detto **Mare di Fuoco**, solcato dalle navi di ottone degli efreet e degli azer e puntellato di isole di ossidiana e di basalto, ospitanti rovine o tane di draghi rossi. Sulle rive di questo mare si erge la Città d'Ottone, e avvicinandosi al Piano dell'Aria queste diventano la Grande Conflagrazione (vedi Piano dell'Aria)
 
 #### La Città d'Ottone
 È la leggendaria città degli efreet, le cui guglie e lura metalliche ne riflettono la natura gloriosa e crudele. Ogni cosa in questa città sembra animata da fiamme guizzanti che rispecchiano l'energia vibrante del luogo. Nel cuore della città si trova il torreggiante Palazzo di Brace, dove il tirannico sultano degli efreet regna supremo, circondato dalla casta nobile e dai suoi schiavi, guardiani, e leccapiedi.
@@ -242,3 +241,35 @@ Se è possibile acquistare un oggetto magico, è estremamente probabile trovarlo
 
 
 ### Piano dell'Acqua
+L'acqua, per natura, scorre con un flusso stabile e costante, ritmico. È il nettare della vita, le lacrime del dolore e il balsamo della solidarietà e della guarigione, che col tempo è in grado di erodere tutto ciò che trova sul suo cammino.
+
+Il sole in questo piano è tiepido, apparentemente in grado di sorgere e tramontare dall'orizzonte. Più volte al giorno, tuttavia, il cielo si annuvola e un diluvio si scatena, spesso accompagnato da una pioggia di fulmini. Di notte, il cielo è illuminato da una schiera di stelle e aurore boreali.
+Il piano è costituito da un oceano sterminato chiamato il **Mare dei Mondi**, puntellato di atolli e isole che poggiano su enormi barriere coralline, che si estendono negli abissi. Le tempeste che si creano nel mare a volte creano dei portali temporanei che trascinano in questo mare le navi del Piano Materiale, lasciando i vascelli sopravvissuti a vagare le acque nel disperato tentativo di tornare a casa.
+
+Il clima è un susseguirsi di condizioni estreme: il mare può essere calmo o tempestoso, senza vie di mezzo. Talvolta, un tremito del firmamento planare può generare un'onda anomala che attraversa tutto il piano, sommergendo intere isole e scagliando le navi contro le barriere coralline.
+
+Nella parte del Mare dei Mondi più vicina alla superficie, chiamata **Mare di Luce**, la vita prospera grazie alla luce del sole. Qui, varie razze di umanoidi acquatici erigono fortezze poggiandosi sulle barriere coralline. I marid sovrintendono con distacco la vita in queste regioni e lasciano le creature inferiori libere di contendersi i territori. Il sedicente imperatore dei marid vive nella **Cittadella delle Diecimila Perle**, un opulento palazzo di corallo tempestato di perle.
+
+Nelle zone più profonde, le **Profondità Oscure**, vivono creature orrende di ogni genere, nel freddo assoluto e la pressione schiacciante che eliminano nel giro di pochi istanti le creature abituate alla superficie. Questa area del mare è dominata dai kraken e da altri possenti leviatani.
+
+Ogni terra emersa è contesa tra le creature che respirano aria, e quando non c'è nient'altro a disposizione, queste costruiscono enormi catene di zattere o navi legate assieme.
+
+Una delle poche isole vere e proprie è l'**Isola del Terrore**, collegata al Piano Materiale tramite una tempesta perenne.
+La regione del piano più vicina al Piano della Terra è chiamata i **Pantani di Limo**, dove l'acqua è appesantita da terriccio e fango che la rende progressivamente la Palude dell'Oblio, che si frappone tra i due piani. All'estremità opposta, vicino al Piano dell'Aria, si trova il **Mare di Ghiaccio**, che pullula di iceberg e creature amanti del freddo, che diventa progressivamente la Coltre Ghiacciata, un ghiacciaio sterminato che divide il Piano dell'Acqua e il Piano dell'Aria. Gli iceberg, fluttuando, possono portare le creature della Coltre Ghiacciata e del Mare di Ghiaccio anche verso acque più calde, dove possono attaccare i vascelli che incontrano.
+Nella **Coltre Ghiacciata**, sferzata da una perenne tormenta di neve, si trovano caverne ghiacciate popolate da yeti, remorhaz, draghi bianchi e altre creature del freddo, coinvolte in un'eterna lotta per dimostrare la loro forza e garantirsi la sopravvivenza.
+
+### Piano dell'Aria
+La natura dell'aria è quella del movimento. L'aria è il soffio della vita, il cambiamento, la brezza che dirada la nebbia dell'ignoranza e l'inerzia delle vecchie idee.
+Il Piano dell'Aria è un cielo sterminato attraversato da venti di intensità variabile, interrotto da alcune isole fluttuanti, portate nel piano da alcuni portali oppure dalle fallite invasioni da parte degli abitanti del Piano della Terra. Questi sono usati come dimora dalle creature dell'aria elementale e spesso sono coperti di rigogliosa vegetazione. Altre creature vivono sui banchi di nuvole, intrise di magia sufficiente a solidificarle per renderle abbastanza forti da sostenere città e castelli.
+
+Le tempeste sono frequenti, spesso paragonabili a temporali con tanto di tuoni e fulmini, ma di tanto in tanto anche dell'intensità di potenti tornado o uragani. La temperatura dell'aria è mite, ad eccezione dei confini con il Piano dell'Acqua, dove è gelida, e con il Piano del Fuoco, dove è rovente. La pioggia e la neve cadono solo nelle parti del piano vicine al Piano dell'Acqua.
+
+La maggior parte del piano è un reticolo di flussi d'aria detti **Venti del Labirinto**, di intensità variabile da una dolce brezza a una bufera urlante in grado di strappare la carne dalle ossa. Persino le creature volanti più abili devono prestare attenzione a non opporsi al vento, per non perdere il controllo.
+
+Qua e là, tra i Venti del Labirinto, si nascondono dei reami raggiungibili solo seguendo una precisa sequenza di venti, e dunque ampiamente protetti dai tentativi di attacco. Uno di questi è il leggendario **Aaqa**, un dominio di guglie d'argento e giardini rigogliosi situato su un fertile frammento di terra, i cui Duchi del Vento sono votati al rispetto e alla difesa della legge e del bene, e vigilano contro le aggressioni del male elementale e contro l'avanzata del Caos Elementale. Possono contare per questo sui servigi degli aarakocra e della razza poco nota dei vaati.
+
+Vicino alla Grande Conflagrazione, che separa il Piano dell'Aria e il Piano del Fuoco, si trovano gli **Stretti degli Scirocchi**, un territorio sferzato da venti caldi e asciutti abitato dai gargoyle provenienti dal Piano della Terra, che si radunano qui per lanciare le loro razzie contro il reame di Aaqa.
+
+Nella **Grande Conflagrazione**, anche detta Piano della Cenere, i venti del Piano dell'Aria si mescolano con le tempeste di cenere del Piano del Fuoco per creare un perenne fronte tempestoso: un muro di fiamme, fumo e cenere, che oscura la vista a distanza di qualche metro e rende difficile i tentativi di spostarsi. In alcuni punti, la cenere forma conglomerati fluttuanti utilizzabili come rifugio.
+
+All'estremità opposta, nei pressi della Coltre Ghiacciata,si trova una regione di venti gelidi chiamata il **Golfo del Mistral**. Qui, le burrasche spingono le tempeste di neve all'interno della Coltre Ghiacciata, oppure le allontanano, portandole versoil cuore del piano. I frammenti di terra che si trovano qui sono innevati oppure ghiacciati.
