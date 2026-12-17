@@ -1,0 +1,1 @@
+![[scheda_personaggio.png | Una scheda del personaggio]] 
