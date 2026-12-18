@@ -4,7 +4,7 @@
     "type": "split",
     "children": [
       {
-        "id": "b974194f3ca53450",
+        "id": "ff89463b282e351f",
         "type": "tabs",
         "children": [
           {
@@ -20,11 +20,11 @@
         ]
       },
       {
-        "id": "cc25c52cc1ba0020",
+        "id": "b974194f3ca53450",
         "type": "tabs",
         "children": [
           {
-            "id": "552bfef8f0163bae",
+            "id": "43f3cb2e4e1a753e",
             "type": "leaf",
             "state": {
               "type": "pdf",
@@ -38,11 +38,11 @@
         ]
       },
       {
-        "id": "3ead06814133d40d",
+        "id": "02bb834f94943f8e",
         "type": "tabs",
         "children": [
           {
-            "id": "281c64b27976a399",
+            "id": "4b1c967467738d6f",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -233,7 +233,7 @@
       "atlas-vtt:Open Atlas VTT": false
     }
   },
-  "active": "281c64b27976a399",
+  "active": "6be261f30e607350",
   "lastOpenFiles": [
     "manuali/D&D/manuali/Guida del Dungeon Master.pdf",
     "manuali/D&D/appunti/Manuale del DM/Piani di Esistenza.md",

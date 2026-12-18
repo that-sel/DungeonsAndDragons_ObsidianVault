@@ -45,7 +45,6 @@ Nel Piano Astrale non si invecchia e non si soffrono fame e sete. Per questo, gl
 $$
 v_{base} = (90 + INT)\text{ cm}
 $$
-
 . Più una creatura è intelligente, dunque, più facilmente riuscirà a controllare i suoi movimenti tramite un atto di volontà.
 
 ### Proiezione Astrale
@@ -273,3 +272,6 @@ Vicino alla Grande Conflagrazione, che separa il Piano dell'Aria e il Piano del 
 Nella **Grande Conflagrazione**, anche detta Piano della Cenere, i venti del Piano dell'Aria si mescolano con le tempeste di cenere del Piano del Fuoco per creare un perenne fronte tempestoso: un muro di fiamme, fumo e cenere, che oscura la vista a distanza di qualche metro e rende difficile i tentativi di spostarsi. In alcuni punti, la cenere forma conglomerati fluttuanti utilizzabili come rifugio.
 
 All'estremità opposta, nei pressi della Coltre Ghiacciata,si trova una regione di venti gelidi chiamata il **Golfo del Mistral**. Qui, le burrasche spingono le tempeste di neve all'interno della Coltre Ghiacciata, oppure le allontanano, portandole versoil cuore del piano. I frammenti di terra che si trovano qui sono innevati oppure ghiacciati.
+
+### Piano della Terra
+La terra è il simbolo della stabilità, della rigidità, della determinazione ferrea e della tradizione.
