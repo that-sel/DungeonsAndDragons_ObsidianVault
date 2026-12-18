@@ -65,13 +65,12 @@
     "type": "split",
     "children": [
       {
-        "id": "8594112d5d445fa1",
+        "id": "abaf4d797329096b",
         "type": "tabs",
         "children": [
           {
             "id": "6be261f30e607350",
             "type": "leaf",
-            "dimension": 33.333333333333336,
             "state": {
               "type": "zen-tabs",
               "state": {},
@@ -124,7 +123,8 @@
               "title": "Bookmarks"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -233,8 +233,10 @@
       "atlas-vtt:Open Atlas VTT": false
     }
   },
-  "active": "43f3cb2e4e1a753e",
+  "active": "eccaccb74dc738f8",
   "lastOpenFiles": [
+    "2026-12-19.md",
+    "manuali/D&D/manuali/Guida del Dungeon Master.pdf",
     "manuali/D&D/appunti/Manuale del DM/Piani di Esistenza.md",
     "atlas-vtt/assets/thumbnails/Occultist_1797633534712_jj2g2s-70275936.webp",
     "atlas-vtt/assets/thumbnails/Assassin_1797633534708_tyfs6d-ec049510.webp",
@@ -247,7 +249,6 @@
     "atlas-vtt/assets/thumbnails/Paladin_1797633534693_zxgzt7-6b3972c1.webp",
     "atlas-vtt/assets/thumbnails/Cleric_1797633534684_psmgd4-b17c37c7.webp",
     "atlas-vtt/assets/thumbnails",
-    "manuali/D&D/manuali/Guida del Dungeon Master.pdf",
     "Oggetti Homebrew/Salvatempo.md",
     "Oggetti Homebrew/Moneta del Tutto o Nulla.md",
     "Oggetti Homebrew/Maschera Polivocale.md",
