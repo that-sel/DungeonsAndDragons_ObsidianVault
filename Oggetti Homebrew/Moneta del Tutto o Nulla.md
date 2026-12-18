@@ -1,9 +1,6 @@
 # Moneta del Tutto o Nulla
 ### Molto raro
-<div align="center">
-  <img src="images/all-or-nothing-coin.png" alt="Moneta del Tutto o Nulla" />
-</div>
-
+![[all-or-nothing-coin.png]]
 **Descrizione:**
 Un semplice gettone di bronzo con un foro al centro. Da un lato presenta un teschio con due ali che si congiungono, dall'altro un intreccio di ramoscelli che culminano in un quadrifoglio.
 

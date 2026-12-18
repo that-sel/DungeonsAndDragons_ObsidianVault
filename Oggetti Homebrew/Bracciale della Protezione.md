@@ -1,8 +1,6 @@
 # Bracciale della Protezione
 ### Wondrous Item, Uncommon (requires attunement)
-<div align="center">
-  <img src="images/barrier-bracer.png" alt="Bracciale della Protezione" />
-</div>
+![[barrier-bracer.png]]
 
 **Descrizione:**
 Stanco di vedere incantatori deflettere gli attacchi senza problemi mentre tu sei costretto a portare un pezzo di metallo gigantesco ovunque? Branton Quark ha la soluzione adatta per te: il campo di forza prodotto dal *Bracciale della Protezione™* replica quasi alla perfezione la magia *Scudo*, lasciandoti però decidere quanta energia utilizzare per ogni attivazione. Questa magia incredibilmente utile non sarà più un'esclusiva dei maghi!

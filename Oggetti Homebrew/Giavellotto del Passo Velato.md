@@ -1,8 +1,6 @@
 # Giavellotto del Passo Velato
 ### Raro - Giavellotto
-<div align="center">
-  <img src="images/javelin-of-misty-step.png" alt="Giavellotto del Passo Velato" />
-</div>
+![[javelin-of-misty-step.png]]
 
 **Descrizione:**
 Un giavellotto veloce e letale quanto un lampo. Permette di teletrasportarsi verso il bersaglio.

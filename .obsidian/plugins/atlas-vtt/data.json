@@ -1,0 +1,8 @@
+{
+  "onboarding": {
+    "completed": {
+      "welcome": true,
+      "dashboard": true
+    }
+  }
+}

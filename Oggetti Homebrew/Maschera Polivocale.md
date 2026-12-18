@@ -1,8 +1,6 @@
 # Maschera Polivocale
 ### Uncomon Wondrous Item
-<div align="center">
-  <img src="images/manyvoice-mask.png" alt="Maschera Polivocale" />
-</div>
+![[manyvoice-mask.png]]
 
 **Descrizione:**
 All'apparenza un semplice foulard, quando questa maschera viene avvolta sul viso permette a chi la indossa di imitare voci e suoni alla perfezione. Progettata dal maestro Cildor della Frontiera, venne usata per vincere la Battaglia di Ebron senza colpo ferire.

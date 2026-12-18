@@ -1,9 +1,6 @@
 # Salvatempo
 ### Raro
-<div align="center">
-  <img src="images/time-keeper.png" alt="Salvatempo" />
-</div>
-
+![[time-keeper.png]]
 **Descrizione:**
 Un orologio da taschino d'oro legato a una catenella. Sul dorso presenta intricate rune circolari e, al centro del quadrante, una finestra sul Vortice Temporale.
 
