@@ -2,7 +2,10 @@
   "onboarding": {
     "completed": {
       "welcome": true,
-      "dashboard": true
+      "dashboard": true,
+      "assets": true
     }
-  }
+  },
+  "diceColour": "accent",
+  "diceFont": "medieval"
 }
